@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#f7f7f7">
+    <title>Dino Run</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-wrapper">
+        <div id="hud">
+            <span id="hi">HI 00000</span>
+            <span id="score">00000</span>
+        </div>
+        <canvas id="game" width="800" height="240"></canvas>
+        <div id="overlay" class="hidden">
+            <div id="overlay-text">G A M E &nbsp; O V E R</div>
+            <div id="overlay-sub">Тап / Пробел — заново</div>
+        </div>
+        <div id="start-hint">Тап / Пробел — старт &nbsp;·&nbsp; Удержание снизу — пригнуться</div>
+        <div id="controls">
+            <button id="btn-jump" aria-label="Прыжок">▲ JUMP</button>
+            <button id="btn-duck" aria-label="Пригнуться">▼ DUCK</button>
+        </div>
+    </div>
+    <script src="game.js" defer></script>
+</body>
+</html>
